@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local vector databases
+chroma_db/
+chroma_test/
+
+# Your PDFs may be private
+*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/

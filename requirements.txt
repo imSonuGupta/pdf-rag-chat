@@ -1,0 +1,10 @@
+pypdf
+streamlit
+python-dotenv
+google-genai
+langchain
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-google-genai
+chromadb

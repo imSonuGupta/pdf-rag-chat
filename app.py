@@ -23,6 +23,12 @@ if uploaded_files:
             all_chunks = []
             for f in uploaded_files:
                 all_chunks.extend(pdf_to_chunks(f, f.name))
+            if not all_chunks:
+                st.error(
+                    "No readable text found. These PDFs may be scanned images. "
+                    "Please upload a text-based PDF."
+                )
+                st.stop()
             st.session_state.db = build_vectorstore(
                 all_chunks, collection=f"pdf_{file_id}", persist_dir=None
             )
